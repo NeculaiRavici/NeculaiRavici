@@ -5,7 +5,7 @@
 
 Third-year Computer Science student at Politehnica Bucharest, co-founder and CTO of [Sentinellis](https://sentinellis.com), and karate trainer since 2023.
 
-**I'm looking for an internship.** Available now for 20–30 hours a week, full-time in summer 2027.
+**I'm looking for an internship.** Available now, full-time.
 
 **[Download my CV (PDF)](Neculai_Ravici-Tataranu_CV.pdf)** · [LinkedIn](https://www.linkedin.com/in/ravici-neculai/) · [neculai.ravici@gmail.com](mailto:neculai.ravici@gmail.com)
 
